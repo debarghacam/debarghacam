@@ -6,7 +6,7 @@ At 20, before I was admitted to the bar, I was in court arguing for children fro
 
 #### 🔨 What I'm building
 
-**Debbie** · a social app for people the feed left lonely.
+**Debbie** · a social app for people to connect with communities around them.
 Social media promised connection and gave us the loneliest generation. Debbie works the other way round: it learns what you're into, finds what's happening around you, and helps you turn it into real plans with real people. No followers, only friends. It launched in November 2026 with students in Cambridge and is growing to Imperial and LSE. I built the first version myself, and I'm now building it with a small team at [Tura](https://tura.club).
 
 #### 🛠️ What I've built
