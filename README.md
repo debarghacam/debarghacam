@@ -17,7 +17,7 @@ An open-source voice agent that lets people in rural India find and apply for we
 - Runs with no API keys; every outside service has an open or public alternative, such as Bhashini
 - Try it: `docker compose up`, then talk to Mala in your browser
 
-**Cita** · an AI citation checker for lawyers, built at the Stanford–Cambridge Hack the Law hackathon (runner-up, White & Case track).
+**[Cita](https://github.com/debarghacam/Cita)** · an AI citation checker for lawyers, built at the Stanford–Cambridge Hack the Law hackathon (runner-up, White & Case track).
 
 #### 🧭 What I care about
 
@@ -31,4 +31,4 @@ LLM, University of Cambridge · Advocate, Supreme Court of India · Founder's Of
 
 #### 📫 Reach me
 
-debargha@tura.club · [LinkedIn](https://www.linkedin.com/in/debargharoy7)
+debargha@tura.club · [Website](https://debarghacam.github.io) · [LinkedIn](https://www.linkedin.com/in/debargharoy7)
